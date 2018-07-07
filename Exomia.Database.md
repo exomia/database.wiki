@@ -6,40 +6,14 @@ public abstract class Exomia.Database.ADatabase<TCommand>
 
 ```
 
-Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `DbConnection` | _connection | connection | 
-| `String` | _connectionString | connectionString | 
-| `Boolean` | _disposed | true if the instance is allready disposed; false otherwise | 
-
-
 Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Add(`Int32` index, `String` query, `PrepareDbCommand<TCommand>` action = null, `Boolean` prepare = True) | Add a new Command to the command list  the command will be prepared after action | 
-| `void` | Add(`TPrim` index, `String` query, `PrepareDbCommand<TCommand>` action = null, `Boolean` prepare = True) | Add a new Command to the command list  the command will be prepared after action | 
 | `void` | Close() |  | 
 | `void` | Connect() |  | 
 | `void` | Connect(`String` connectionString) |  | 
-| `Boolean` | CreateConnection(`DbConnection&` connection) | create a new database connection | 
 | `void` | Dispose() | call to dispose the instance | 
-| `void` | Finalize() | ADatabase destructor | 
-| `TCommand` | Get(`Int32` index, `Object[]` args) | get a database command from the command list | 
-| `TCommand` | Get(`TPrim` index, `Object[]` args) | get a database command from the command list | 
-| `void` | OnClosed() | called than a connection is closed | 
-| `void` | OnConnected() | called than a new connection is established | 
-| `void` | OnDispose(`Boolean` disposing) | called then the instance is disposing | 
-| `void` | PrepareCommands() | called after a valid connection is established | 
-
-
-Static Fields
-
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `Int32` | DATABASE_TIMEOUT | DATABASE_TIMEOUT | 
 
 
 ## `DatabaseManager`
