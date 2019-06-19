@@ -22,9 +22,9 @@ Methods
 | --- | --- | --- | 
 | `void` | Add(`Int32` index, `String` query, `PrepareDbCommand<TCommand>` action = null, `Boolean` prepare = True) | Add a new Command to the command list the command will be prepared after action. | 
 | `void` | Add(`TPrim` index, `String` query, `PrepareDbCommand<TCommand>` action = null, `Boolean` prepare = True) | Add a new Command to the command list the command will be prepared after action. | 
-| `void` | Close() | inheritdoc | 
-| `void` | Connect() | inheritdoc | 
-| `void` | Connect(`String` connectionString) | inheritdoc | 
+| `void` | Close() | close a opened connection. | 
+| `void` | Connect() | Opens a connection to a database with the specified connection string. | 
+| `void` | Connect(`String` connectionString) | Opens a connection to a database with the specified connection string. | 
 | `Boolean` | CreateConnection(`DbConnection&` connection) | create a new database connection. | 
 | `void` | Dispose() | call to dispose the instance. | 
 | `void` | Finalize() | ADatabase destructor. | 
@@ -56,10 +56,10 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Lock(`DatabaseAction<TDatabase>` action) | inheritdoc | 
-| `TResult` | Lock(`DatabaseFunction<TDatabase, TResult>` func) | inheritdoc | 
-| `void` | Register(`Int32` count, `Func<IDatabasePoolContainer<TDatabase>>` createIOPoolContainer = null, `DatabaseAction<TDatabase>` action = null) | inheritdoc | 
-| `void` | Unregister(`DatabaseAction<TDatabase>` action = null) | inheritdoc | 
+| `void` | Lock(`DatabaseAction<TDatabase>` action) | Lock a database from the IO pool and perform an action on it. | 
+| `TResult` | Lock(`DatabaseFunction<TDatabase, TResult>` func) | Lock a database from the IO pool and perform an action on it. | 
+| `void` | Register(`Int32` count, `Func<IDatabasePoolContainer<TDatabase>>` createIOPoolContainer = null, `DatabaseAction<TDatabase>` action = null) | Register a new database IO pool. | 
+| `void` | Unregister(`DatabaseAction<TDatabase>` action = null) | Unregister a database IO pool. | 
 
 
 ## `DatabaseManager<TDatabase>`
