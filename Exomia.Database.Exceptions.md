@@ -1,6 +1,6 @@
 ## `DbConnectionException`
 
-DbConnectionException class
+Exception for signalling database connection errors.
 ```csharp
 public class Exomia.Database.Exceptions.DbConnectionException
     : DbException, ISerializable, _Exception
@@ -9,7 +9,7 @@ public class Exomia.Database.Exceptions.DbConnectionException
 
 ## `NullDbConnectionException`
 
-NullDbConnectionException class
+Exception for signalling null database connection errors.
 ```csharp
 public class Exomia.Database.Exceptions.NullDbConnectionException
     : DbException, ISerializable, _Exception
@@ -18,7 +18,7 @@ public class Exomia.Database.Exceptions.NullDbConnectionException
 
 ## `NullDbConnectionStringException`
 
-NullDbConnectionStringException class
+Exception for signalling null database connection string errors.
 ```csharp
 public class Exomia.Database.Exceptions.NullDbConnectionStringException
     : DbException, ISerializable, _Exception

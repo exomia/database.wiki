@@ -1,5 +1,6 @@
 ## `ADatabase<TCommand>`
 
+A database.
 ```csharp
 public abstract class Exomia.Database.ADatabase<TCommand>
     : IDatabase, IDisposable
@@ -13,11 +14,12 @@ Methods
 | `void` | Close() |  | 
 | `void` | Connect() |  | 
 | `void` | Connect(`String` connectionString) |  | 
-| `void` | Dispose() | call to dispose the instance | 
+| `void` | Dispose() | call to dispose the instance. | 
 
 
 ## `DatabaseManager`
 
+Manager for databases. This class cannot be inherited.
 ```csharp
 public class Exomia.Database.DatabaseManager
     : IDatabaseManager
@@ -36,7 +38,7 @@ Methods
 
 ## `DatabaseManager<TDatabase>`
 
-DatabaseManager static class
+Manager for databases.
 ```csharp
 public static class Exomia.Database.DatabaseManager<TDatabase>
 
@@ -54,7 +56,7 @@ Static Methods
 
 ## `IDatabase`
 
-IDatabase interface
+Interface for database.
 ```csharp
 public interface Exomia.Database.IDatabase
     : IDisposable
@@ -65,14 +67,14 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Close() | close a opened connection | 
-| `void` | Connect() | Opens a connection to a database with the speciefied connection string | 
-| `void` | Connect(`String` connectionString) | Opens a connection to a database with the speciefied connection string | 
+| `void` | Close() | close a opened connection. | 
+| `void` | Connect() | Opens a connection to a database with the specified connection string. | 
+| `void` | Connect(`String` connectionString) | Opens a connection to a database with the specified connection string. | 
 
 
 ## `IDatabaseManager`
 
-IDatabaseManager interface
+Interface for database manager.
 ```csharp
 public interface Exomia.Database.IDatabaseManager
 
@@ -90,7 +92,7 @@ Methods
 
 ## `IDatabasePoolContainer`
 
-IDatabasePoolContainer wrapper interface
+IDatabasePoolContainer wrapper interface.
 ```csharp
 public interface Exomia.Database.IDatabasePoolContainer
     : IDisposable
@@ -99,7 +101,7 @@ public interface Exomia.Database.IDatabasePoolContainer
 
 ## `IDatabasePoolContainer<TDatabase>`
 
-IDatabasePoolContainer interface
+IDatabasePoolContainer interface.
 ```csharp
 public interface Exomia.Database.IDatabasePoolContainer<TDatabase>
     : IDatabasePoolContainer, IDisposable
@@ -110,9 +112,9 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Add(`TDatabase` database) | adds a new database | 
-| `IEnumerable<TDatabase>` | Foreach() | iterate over all added databases | 
-| `void` | Lock(`DatabaseAction<TDatabase>` action) | Lock a database from the IO pool and perform an action on it | 
-| `TResult` | Lock(`DatabaseFunction<TDatabase, TResult>` func) | Lock a database from the IO pool and perform an action on it | 
+| `void` | Add(`TDatabase` database) | adds a new database. | 
+| `IEnumerable<TDatabase>` | Foreach() | iterate over all added databases. | 
+| `void` | Lock(`DatabaseAction<TDatabase>` action) | Lock a database from the IO pool and perform an action on it. | 
+| `TResult` | Lock(`DatabaseFunction<TDatabase, TResult>` func) | Lock a database from the IO pool and perform an action on it. | 
 
 
