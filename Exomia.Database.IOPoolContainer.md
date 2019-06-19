@@ -11,11 +11,11 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Add(`TDatabase` database) | <inheritdoc /> | 
-| `void` | Dispose() | <inheritdoc /> | 
-| `IEnumerable<TDatabase>` | Foreach() | <inheritdoc /> | 
-| `void` | Lock(`DatabaseAction<TDatabase>` action) | <inheritdoc /> | 
-| `TResult` | Lock(`DatabaseFunction<TDatabase, TResult>` func) | <inheritdoc /> | 
+| `void` | Add(`TDatabase` database) | inheritdoc | 
+| `void` | Dispose() | inheritdoc | 
+| `IEnumerable<TDatabase>` | Foreach() | inheritdoc | 
+| `void` | Lock(`DatabaseAction<TDatabase>` action) | inheritdoc | 
+| `TResult` | Lock(`DatabaseFunction<TDatabase, TResult>` func) | inheritdoc | 
 
 
 ## `SemaphoreLockDatabaseIOPoolContainer<TDatabase>`
@@ -31,11 +31,11 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Add(`TDatabase` database) | <inheritdoc /> | 
-| `void` | Dispose() | <inheritdoc /> | 
-| `IEnumerable<TDatabase>` | Foreach() | <inheritdoc /> | 
-| `void` | Lock(`DatabaseAction<TDatabase>` action) | <inheritdoc /> | 
-| `TResult` | Lock(`DatabaseFunction<TDatabase, TResult>` func) | <inheritdoc /> | 
+| `void` | Add(`TDatabase` database) | inheritdoc | 
+| `void` | Dispose() | inheritdoc | 
+| `IEnumerable<TDatabase>` | Foreach() | inheritdoc | 
+| `void` | Lock(`DatabaseAction<TDatabase>` action) | inheritdoc | 
+| `TResult` | Lock(`DatabaseFunction<TDatabase, TResult>` func) | inheritdoc | 
 
 
 ## `SpinWaitDatabaseIOPoolContainer<TDatabase>`
@@ -51,10 +51,10 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Add(`TDatabase` database) | <inheritdoc /> | 
-| `void` | Dispose() | <inheritdoc /> | 
-| `IEnumerable<TDatabase>` | Foreach() | <inheritdoc /> | 
-| `void` | Lock(`DatabaseAction<TDatabase>` action) | <inheritdoc /> | 
-| `TResult` | Lock(`DatabaseFunction<TDatabase, TResult>` func) | <inheritdoc /> | 
+| `void` | Add(`TDatabase` database) | inheritdoc | 
+| `void` | Dispose() | inheritdoc | 
+| `IEnumerable<TDatabase>` | Foreach() | inheritdoc | 
+| `void` | Lock(`DatabaseAction<TDatabase>` action) | inheritdoc | 
+| `TResult` | Lock(`DatabaseFunction<TDatabase, TResult>` func) | inheritdoc | 
 
 
