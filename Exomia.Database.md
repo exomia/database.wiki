@@ -22,9 +22,9 @@ Methods
 | --- | --- | --- | 
 | `void` | Add(`Int32` index, `String` query, `PrepareDbCommand<TCommand>` action = null, `Boolean` prepare = True) | Add a new Command to the command list the command will be prepared after action. | 
 | `void` | Add(`TPrim` index, `String` query, `PrepareDbCommand<TCommand>` action = null, `Boolean` prepare = True) | Add a new Command to the command list the command will be prepared after action. | 
-| `void` | Close() |  | 
-| `void` | Connect() |  | 
-| `void` | Connect(`String` connectionString) |  | 
+| `void` | Close() | <inheritdoc /> | 
+| `void` | Connect() | <inheritdoc /> | 
+| `void` | Connect(`String` connectionString) | <inheritdoc /> | 
 | `Boolean` | CreateConnection(`DbConnection&` connection) | create a new database connection. | 
 | `void` | Dispose() | call to dispose the instance. | 
 | `void` | Finalize() | ADatabase destructor. | 
@@ -56,10 +56,10 @@ Methods
 
 | Type | Name | Summary | 
 | --- | --- | --- | 
-| `void` | Lock(`DatabaseAction<TDatabase>` action) |  | 
-| `TResult` | Lock(`DatabaseFunction<TDatabase, TResult>` func) |  | 
-| `void` | Register(`Int32` count, `Func<IDatabasePoolContainer<TDatabase>>` createIOPoolContainer = null, `DatabaseAction<TDatabase>` action = null) |  | 
-| `void` | Unregister(`DatabaseAction<TDatabase>` action = null) |  | 
+| `void` | Lock(`DatabaseAction<TDatabase>` action) | <inheritdoc /> | 
+| `TResult` | Lock(`DatabaseFunction<TDatabase, TResult>` func) | <inheritdoc /> | 
+| `void` | Register(`Int32` count, `Func<IDatabasePoolContainer<TDatabase>>` createIOPoolContainer = null, `DatabaseAction<TDatabase>` action = null) | <inheritdoc /> | 
+| `void` | Unregister(`DatabaseAction<TDatabase>` action = null) | <inheritdoc /> | 
 
 
 ## `DatabaseManager<TDatabase>`
