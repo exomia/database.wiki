@@ -1,4 +1,4 @@
-## `DbConnectionException`
+# <code>DbConnectionException</code>
 
 Exception for signalling database connection errors.
 ```csharp
@@ -7,17 +7,15 @@ public class Exomia.Database.Exceptions.DbConnectionException
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | DbConnectionException() | Initializes a new instance of the [Exomia.Database.Exceptions.DbConnectionException](Exomia.Database.Exceptions#dbconnectionexception) class. | 
-| `.ctor` | DbConnectionException(`String` message) | Initializes a new instance of the [Exomia.Database.Exceptions.DbConnectionException](Exomia.Database.Exceptions#dbconnectionexception) class. | 
-| `.ctor` | DbConnectionException(`String` message, `Int32` errorCode) | Initializes a new instance of the [Exomia.Database.Exceptions.DbConnectionException](Exomia.Database.Exceptions#dbconnectionexception) class. | 
-| `.ctor` | DbConnectionException(`String` message, `Exception` innerException) | Initializes a new instance of the [Exomia.Database.Exceptions.DbConnectionException](Exomia.Database.Exceptions#dbconnectionexception) class. | 
+<details><summary><code>.ctor</code> .ctor()</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.Exceptions.DbConnectionException](Exomia.Database.Exceptions#dbconnectionexception) class.</p><hr /></details>
+<details><summary><code>.ctor</code> .ctor(<code>String</code> message)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.Exceptions.DbConnectionException](Exomia.Database.Exceptions#dbconnectionexception) class.</p><h3>Parameter:</h3><p><ul><li><code>message</code> - The message.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> .ctor(<code>String</code> message, <code>Int32</code> errorCode)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.Exceptions.DbConnectionException](Exomia.Database.Exceptions#dbconnectionexception) class.</p><h3>Parameter:</h3><p><ul><li><code>message</code> - The message.</li><li><code>errorCode</code> - The error code.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> .ctor(<code>String</code> message, <code>Exception</code> innerException)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.Exceptions.DbConnectionException](Exomia.Database.Exceptions#dbconnectionexception) class.</p><h3>Parameter:</h3><p><ul><li><code>message</code> - The message.</li><li><code>innerException</code> - The inner exception.</li></ul></p><hr /></details>
 
-
-## `NullDbConnectionException`
+___
+# <code>NullDbConnectionException</code>
 
 Exception for signalling null database connection errors.
 ```csharp
@@ -26,17 +24,15 @@ public class Exomia.Database.Exceptions.NullDbConnectionException
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | NullDbConnectionException() | Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionException](Exomia.Database.Exceptions#nulldbconnectionexception) class. | 
-| `.ctor` | NullDbConnectionException(`String` message) | Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionException](Exomia.Database.Exceptions#nulldbconnectionexception) class. | 
-| `.ctor` | NullDbConnectionException(`String` message, `Int32` errorCode) | Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionException](Exomia.Database.Exceptions#nulldbconnectionexception) class. | 
-| `.ctor` | NullDbConnectionException(`String` message, `Exception` innerException) | Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionException](Exomia.Database.Exceptions#nulldbconnectionexception) class. | 
+<details><summary><code>.ctor</code> .ctor()</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionException](Exomia.Database.Exceptions#nulldbconnectionexception) class.</p><hr /></details>
+<details><summary><code>.ctor</code> .ctor(<code>String</code> message)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionException](Exomia.Database.Exceptions#nulldbconnectionexception) class.</p><h3>Parameter:</h3><p><ul><li><code>message</code> - The message.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> .ctor(<code>String</code> message, <code>Int32</code> errorCode)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionException](Exomia.Database.Exceptions#nulldbconnectionexception) class.</p><h3>Parameter:</h3><p><ul><li><code>message</code> - The message.</li><li><code>errorCode</code> - The error code.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> .ctor(<code>String</code> message, <code>Exception</code> innerException)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionException](Exomia.Database.Exceptions#nulldbconnectionexception) class.</p><h3>Parameter:</h3><p><ul><li><code>message</code> - The message.</li><li><code>innerException</code> - The inner exception.</li></ul></p><hr /></details>
 
-
-## `NullDbConnectionStringException`
+___
+# <code>NullDbConnectionStringException</code>
 
 Exception for signalling null database connection string errors.
 ```csharp
@@ -45,13 +41,11 @@ public class Exomia.Database.Exceptions.NullDbConnectionStringException
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | NullDbConnectionStringException() | Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionStringException](Exomia.Database.Exceptions#nulldbconnectionstringexception) class. | 
-| `.ctor` | NullDbConnectionStringException(`String` message) | Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionStringException](Exomia.Database.Exceptions#nulldbconnectionstringexception) class. | 
-| `.ctor` | NullDbConnectionStringException(`String` message, `Int32` errorCode) | Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionStringException](Exomia.Database.Exceptions#nulldbconnectionstringexception) class. | 
-| `.ctor` | NullDbConnectionStringException(`String` message, `Exception` innerException) | Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionStringException](Exomia.Database.Exceptions#nulldbconnectionstringexception) class. | 
+<details><summary><code>.ctor</code> .ctor()</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionStringException](Exomia.Database.Exceptions#nulldbconnectionstringexception) class.</p><hr /></details>
+<details><summary><code>.ctor</code> .ctor(<code>String</code> message)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionStringException](Exomia.Database.Exceptions#nulldbconnectionstringexception) class.</p><h3>Parameter:</h3><p><ul><li><code>message</code> - The message.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> .ctor(<code>String</code> message, <code>Int32</code> errorCode)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionStringException](Exomia.Database.Exceptions#nulldbconnectionstringexception) class.</p><h3>Parameter:</h3><p><ul><li><code>message</code> - The message.</li><li><code>errorCode</code> - The error code.</li></ul></p><hr /></details>
+<details><summary><code>.ctor</code> .ctor(<code>String</code> message, <code>Exception</code> innerException)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.Exceptions.NullDbConnectionStringException](Exomia.Database.Exceptions#nulldbconnectionstringexception) class.</p><h3>Parameter:</h3><p><ul><li><code>message</code> - The message.</li><li><code>innerException</code> - The inner exception.</li></ul></p><hr /></details>
 
-
+___

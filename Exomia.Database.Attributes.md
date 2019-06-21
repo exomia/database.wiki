@@ -1,4 +1,4 @@
-## `DbSettingsAttribute`
+# <code>DbSettingsAttribute</code>
 
 Attribute for database settings. This class cannot be inherited.
 ```csharp
@@ -7,17 +7,13 @@ public class Exomia.Database.Attributes.DbSettingsAttribute
 
 ```
 
-Constructors
+## Constructors
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `.ctor` | DbSettingsAttribute(`String` connectionString) |  | 
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor(<code>String</code> connectionString)<br />
 
+___
+## Properties
 
-Properties
+<details><summary><code>String</code> ConnectionString</summary><h3>Summary:</h3><p>ConnectionString.</p><hr /></details>
 
-| Type | Name | Summary | 
-| --- | --- | --- | 
-| `String` | ConnectionString | ConnectionString. | 
-
-
+___
