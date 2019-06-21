@@ -9,8 +9,8 @@ public class Exomia.Database.IOPoolContainer.MonitorWaitDatabaseIOPoolContainer<
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor()<br />
-<details><summary><code>.ctor</code> .ctor(<code>Int32</code> capacity)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.IOPoolContainer.MonitorWaitDatabaseIOPoolContainer`1](Exomia.Database.IOPoolContainer#monitorwaitdatabaseiopoolcontainer`1) class.</p><h3>Parameter:</h3><p><ul><li><code>capacity</code> - The capacity.</li></ul></p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> MonitorWaitDatabaseIOPoolContainer`1()<br />
+<details><summary><code>.ctor</code> MonitorWaitDatabaseIOPoolContainer`1(<code>Int32</code> capacity)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Database.IOPoolContainer#monitorwaitdatabaseiopoolcontainer`1">Exomia.Database.IOPoolContainer.MonitorWaitDatabaseIOPoolContainer`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>capacity</code> - The capacity.</li></ul></p><hr /></details>
 
 ___
 ## Methods
@@ -33,8 +33,8 @@ public class Exomia.Database.IOPoolContainer.SemaphoreLockDatabaseIOPoolContaine
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor()<br />
-<details><summary><code>.ctor</code> .ctor(<code>Int32</code> capacity)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.IOPoolContainer.SemaphoreLockDatabaseIOPoolContainer`1](Exomia.Database.IOPoolContainer#semaphorelockdatabaseiopoolcontainer`1) class.</p><h3>Parameter:</h3><p><ul><li><code>capacity</code> - The capacity.</li></ul></p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> SemaphoreLockDatabaseIOPoolContainer`1()<br />
+<details><summary><code>.ctor</code> SemaphoreLockDatabaseIOPoolContainer`1(<code>Int32</code> capacity)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Database.IOPoolContainer#semaphorelockdatabaseiopoolcontainer`1">Exomia.Database.IOPoolContainer.SemaphoreLockDatabaseIOPoolContainer`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>capacity</code> - The capacity.</li></ul></p><hr /></details>
 
 ___
 ## Methods
@@ -57,8 +57,8 @@ public class Exomia.Database.IOPoolContainer.SpinWaitDatabaseIOPoolContainer<TDa
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor()<br />
-<details><summary><code>.ctor</code> .ctor(<code>Int32</code> capacity)</summary><h3>Summary:</h3><p>Initializes a new instance of the [Exomia.Database.IOPoolContainer.SpinWaitDatabaseIOPoolContainer`1](Exomia.Database.IOPoolContainer#spinwaitdatabaseiopoolcontainer`1) class.</p><h3>Parameter:</h3><p><ul><li><code>capacity</code> - The capacity.</li></ul></p><hr /></details>
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> SpinWaitDatabaseIOPoolContainer`1()<br />
+<details><summary><code>.ctor</code> SpinWaitDatabaseIOPoolContainer`1(<code>Int32</code> capacity)</summary><h3>Summary:</h3><p>Initializes a new instance of the <a href="Exomia.Database.IOPoolContainer#spinwaitdatabaseiopoolcontainer`1">Exomia.Database.IOPoolContainer.SpinWaitDatabaseIOPoolContainer`1</a> class.</p><h3>Parameter:</h3><p><ul><li><code>capacity</code> - The capacity.</li></ul></p><hr /></details>
 
 ___
 ## Methods

@@ -9,7 +9,7 @@ public class Exomia.Database.Attributes.DbSettingsAttribute
 
 ## Constructors
 
-&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> .ctor(<code>String</code> connectionString)<br />
+&nbsp;&nbsp;&nbsp;&nbsp;<code>.ctor</code> DbSettingsAttribute(<code>String</code> connectionString)<br />
 
 ___
 ## Properties
