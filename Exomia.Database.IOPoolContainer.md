@@ -7,6 +7,14 @@ public class Exomia.Database.IOPoolContainer.MonitorWaitDatabaseIOPoolContainer<
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | MonitorWaitDatabaseIOPoolContainer`1() |  | 
+| `.ctor` | MonitorWaitDatabaseIOPoolContainer`1(`Int32` capacity) |  | 
+
+
 Methods
 
 | Type | Name | Summary | 
@@ -27,6 +35,14 @@ public class Exomia.Database.IOPoolContainer.SemaphoreLockDatabaseIOPoolContaine
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | SemaphoreLockDatabaseIOPoolContainer`1() |  | 
+| `.ctor` | SemaphoreLockDatabaseIOPoolContainer`1(`Int32` capacity) |  | 
+
+
 Methods
 
 | Type | Name | Summary | 
@@ -46,6 +62,14 @@ public class Exomia.Database.IOPoolContainer.SpinWaitDatabaseIOPoolContainer<TDa
     : IDatabasePoolContainer<TDatabase>, IDatabasePoolContainer, IDisposable
 
 ```
+
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | SpinWaitDatabaseIOPoolContainer`1() |  | 
+| `.ctor` | SpinWaitDatabaseIOPoolContainer`1(`Int32` capacity) |  | 
+
 
 Methods
 

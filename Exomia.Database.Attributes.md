@@ -7,6 +7,13 @@ public class Exomia.Database.Attributes.DbSettingsAttribute
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | DbSettingsAttribute(`String` connectionString) |  | 
+
+
 Properties
 
 | Type | Name | Summary | 

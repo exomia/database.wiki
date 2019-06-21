@@ -7,6 +7,13 @@ public abstract class Exomia.Database.ADatabase<TCommand>
 
 ```
 
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | ADatabase`1() | ADatabase constructor. | 
+
+
 Fields
 
 | Type | Name | Summary | 
@@ -27,7 +34,6 @@ Methods
 | `void` | Connect(`String` connectionString) | Opens a connection to a database with the specified connection string. | 
 | `Boolean` | CreateConnection(`DbConnection&` connection) | create a new database connection. | 
 | `void` | Dispose() | call to dispose the instance. | 
-| `void` | Finalize() | ADatabase destructor. | 
 | `TCommand` | Get(`Int32` index, `Object[]` args) | get a database command from the command list. | 
 | `TCommand` | Get(`TPrim` index, `Object[]` args) | get a database command from the command list. | 
 | `void` | OnClosed() | called than a connection is closed. | 
@@ -51,6 +57,13 @@ public class Exomia.Database.DatabaseManager
     : IDatabaseManager
 
 ```
+
+Constructors
+
+| Type | Name | Summary | 
+| --- | --- | --- | 
+| `.ctor` | DatabaseManager() | DatabaseManager constructor. | 
+
 
 Methods
 
